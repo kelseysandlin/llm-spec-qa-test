@@ -1,0 +1,6 @@
+{
+  "name": "LLM Spec Q&A",
+  "dockerFile": "Dockerfile",
+  "forwardPorts": [8000],
+  "postCreateCommand": "pip install -r backend/requirements.txt"
+}
